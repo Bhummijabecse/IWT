@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bouncing Ball</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background-color: black;
+    }
+
+    .ball {
+      width: 80px;
+      height: 80px;
+      background-color: red;
+      border-radius: 50%;
+      position: absolute;
+      animation: moveBall 6s linear 1 forwards;
+    }
+
+    @keyframes moveBall {
+     
+      0% {
+        top: 0%;
+        left: 0%;
+      }
+
+      20% {
+        top: 90%;
+        left: 25%;
+      }
+
+      40% {
+        top: 0%;
+        left: 50%;
+      }
+
+      60% {
+        top: 95%;
+        left: 75%;
+      }
+
+      80% {
+        top: 0%;
+        left: 93%;
+      }
+
+      100% {
+        top: 45%;
+        left: 48%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ball"></div>
+
+</body>
+</html>
